@@ -1,0 +1,11 @@
+doc_id,review_source,category,content
+IR001,Twitter,Battery,After iOS update battery health dropped from 92% to 88% in two months.
+IR002,App Store,Battery,"Battery drains very fast after latest update, not satisfied."
+IR003,Reddit,Battery,My iPhone battery lasts all day with moderate usage.
+IR004,Twitter,Performance,Phone becomes hot while charging and using mobile data.
+IR005,App Store,Performance,Excellent performance but battery backup could be better.
+IR006,Reddit,Charging,Fast charging is convenient but phone heats up a lot.
+IR007,Twitter,Update,Battery life was better before iOS update.
+IR008,App Store,Overall,"Very smooth experience, camera and battery are good."
+IR009,Reddit,Usage,Heavy gaming reduces battery health quickly.
+IR010,Twitter,Complaint,Battery replacement is too expensive for older models.

@@ -1,0 +1,11 @@
+doc_id,source,category,content
+BH001,Apple Support,Charging,Battery health decreases faster if the device is frequently charged above 80 percent and kept plugged in for long durations.
+BH002,Apple Support,Charging,Using fast chargers regularly can generate heat which negatively impacts long-term battery health.
+BH003,Research Paper,Temperature,Optimal battery operating temperature is between 16°C and 22°C. Heat accelerates battery aging.
+BH004,Apple Support,Usage,Heavy gaming and video streaming cause higher discharge cycles which reduce battery lifespan.
+BH005,Apple Support,Battery Cycle,A lithium-ion battery is designed to retain up to 80 percent of its original capacity after 500 full charge cycles.
+BH006,Apple Support,Optimization,Optimized Battery Charging slows battery aging by learning user charging habits.
+BH007,Technical Blog,Background Apps,Apps running continuously in the background increase power drain and battery degradation.
+BH008,Apple Support,Environment,Using a phone while charging increases internal temperature and damages battery cells.
+BH009,Research Article,Storage,Storing a phone at 100 percent charge for long periods accelerates battery wear.
+BH010,Apple Support,Replacement,Apple recommends battery replacement when health drops below 80 percent.
